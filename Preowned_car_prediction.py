@@ -52,81 +52,81 @@ DATA['brand']=DATA['brand'].fillna('unknown')
 # print(DATA['brand'])
 # print(DATA['brand'].unique())
 
-DATA['model']=DATA['model'].str.lower()
-DATA['model']=DATA['model'].fillna('unknown')
-# print("MODELS")
-# print(DATA['model'])
-# print(DATA['model'].unique())
+# DATA['model']=DATA['model'].str.lower()
+# DATA['model']=DATA['model'].fillna('unknown')
+# # print("MODELS")
+# # print(DATA['model'])
+# # print(DATA['model'].unique())
 
-DATA['fuel_type']=DATA['fuel_type'].str.lower()
-DATA['fuel_type']=DATA['fuel_type'].fillna('unknown')
-# print(DATA['fuel_type'])
-# print(DATA['fuel_type'].unique())
+# DATA['fuel_type']=DATA['fuel_type'].str.lower()
+# DATA['fuel_type']=DATA['fuel_type'].fillna('unknown')
+# # print(DATA['fuel_type'])
+# # print(DATA['fuel_type'].unique())
 
-# print(DATA['has_insurance'])
-# print(DATA['has_insurance'].unique())
-DATA['has_insurance']=(DATA['has_insurance'].fillna('unknown'))
+# # print(DATA['has_insurance'])
+# # print(DATA['has_insurance'].unique())
+# DATA['has_insurance']=(DATA['has_insurance'].fillna('unknown'))
 
-# (price)
-DATA['price']=DATA['price'].fillna(DATA['price']).mean()
-# print(DATA['price'].to_string())
+# # (price)
+# DATA['price']=DATA['price'].fillna(DATA['price']).mean()
+# # print(DATA['price'].to_string())
 
-# (transmission)
-DATA['transmission']=DATA['transmission'].fillna('unknown')
-# print(DATA['transmission'].to_string())
+# # (transmission)
+# DATA['transmission']=DATA['transmission'].fillna('unknown')
+# # print(DATA['transmission'].to_string())
 
-# (spare_key)
-DATA['spare_key']=DATA['spare_key'].fillna('unknown')
-# print(DATA['spare_key'].to_string())
+# # (spare_key)
+# DATA['spare_key']=DATA['spare_key'].fillna('unknown')
+# # print(DATA['spare_key'].to_string())
 
-# (title)
-DATA['title']=DATA['title'].fillna('unknown')
-# print(DATA['title'].to_string())
+# # (title)
+# DATA['title']=DATA['title'].fillna('unknown')
+# # print(DATA['title'].to_string())
 
-# (overall cost)
-DATA['overall_cost']=DATA['overall_cost'].fillna(DATA['overall_cost'].mean())
+# # (overall cost)
+# DATA['overall_cost']=DATA['overall_cost'].fillna(DATA['overall_cost'].mean())
 
-# (ownership)
-DATA['ownership']=DATA['ownership'].fillna('unknown')
+# # (ownership)
+# DATA['ownership']=DATA['ownership'].fillna('unknown')
 
-# km_driven
-DATA['km_driven']=DATA['km_driven'].fillna(DATA['km_driven'].median())
+# # km_driven
+# DATA['km_driven']=DATA['km_driven'].fillna(DATA['km_driven'].median())
 
-# MAKE_YEAR
-DATA['make_year']=DATA['make_year'].fillna('UNKNOWN')
+# # MAKE_YEAR
+# DATA['make_year']=DATA['make_year'].fillna('UNKNOWN')
 
-# reg_no
-DATA['reg_number'].fillna('unknown')
-print(DATA)
+# # reg_no
+# DATA['reg_number'].fillna('unknown')
+# print(DATA)
 
-# print(DATA.isnull().sum())
-
-
-from sklearn.model_selection import train_test_split
-from sklearn.tree import DecisionTreeRegressor
+# # print(DATA.isnull().sum())
 
 
-X = DATA[['km_driven', 'engine_capacity(CC)', 'overall_cost']]
-
-y = DATA['price']
-
-X_train, X_test, y_train, y_test = train_test_split(
-    X, y, test_size=0.2, random_state=42
-)
+# from sklearn.model_selection import train_test_split
+# from sklearn.tree import DecisionTreeRegressor
 
 
-model = DecisionTreeRegressor()
+# X = DATA[['km_driven', 'engine_capacity(CC)', 'overall_cost']]
+
+# y = DATA['price']
+
+# X_train, X_test, y_train, y_test = train_test_split(
+#     X, y, test_size=0.2, random_state=42
+# )
 
 
-model.fit(X_train, y_train)
+# model = DecisionTreeRegressor()
 
-y_pred = model.predict(X_test)
 
-print("Actual Price:")
-print(y_test)
+# model.fit(X_train, y_train)
 
-print("Predicted Price:")
-print(y_pred)
+# y_pred = model.predict(X_test)
+
+# print("Actual Price:")
+# print(y_test)
+
+# print("Predicted Price:")
+# print(y_pred)
 
 
 
