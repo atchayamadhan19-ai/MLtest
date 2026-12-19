@@ -16,6 +16,6 @@ x_train,x_test,y_train,y_test = train_test_split (x,y, test_size=0.2, random_sta
 
 model.fit(x_train, y_train)
 
-pred=model.predict(pd.DataFrame({"hours":[8]}))
+pred=model.predict(pd.DataFrame({"hours":[15]}))
 
 print(pred)
