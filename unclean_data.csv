@@ -1,0 +1,15 @@
+Student_ID,Name,Study_Hours,Attendance,Marks,Result
+1,Anu,5,90,75,pass
+2,Bala,3,80,60,pass
+3,Charan,,85,65,pass
+4,Divya,2,70,45,fail
+5,Esha,6,95,88,pass
+6,Gokul,4,82,70,pass
+7,Hari,3,,55,Fail
+8,Indhu,5,90,75,pass
+9,Nila,-2,75,50,Fail
+10,Kavi,4,85,,pass
+11,Meena,6,92,85,pass
+12,Anu,5,90,75,pass
+13,Sri,2,65,40,Fail
+14,Asha,3,78,58,Fail
